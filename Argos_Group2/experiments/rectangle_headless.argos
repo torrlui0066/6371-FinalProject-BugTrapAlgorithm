@@ -1,0 +1,129 @@
+<argos-configuration>
+  <framework>
+    <system threads="0" />
+    <experiment length="0" ticks_per_second="30" random_seed="7" />
+  </framework>
+  <controllers>
+    <group2_drive id="drive" library="./build/libgroup2">
+      <actuators>
+        <differential_steering implementation="default" />
+      </actuators>
+      <sensors>
+        <positioning implementation="default" />
+      </sensors>
+      <params />
+    </group2_drive>
+  </controllers>
+  <loop_functions library="./build/libgroup2" label="group2_loop" layout="rectangle" />
+  <arena size="50,50,2" center="0,0,1">
+    <floor id="floor" source="loop_functions" pixels_per_meter="10" />
+    <e-puck id="ep0">
+      <body position="18.100000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep1">
+      <body position="18.300000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep2">
+      <body position="18.500000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep3">
+      <body position="18.700000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep4">
+      <body position="18.900000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep5">
+      <body position="18.100000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep6">
+      <body position="18.300000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep7">
+      <body position="18.500000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep8">
+      <body position="18.700000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep9">
+      <body position="18.900000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep10">
+      <body position="18.100000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep11">
+      <body position="18.300000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep12">
+      <body position="18.500000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep13">
+      <body position="18.700000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep14">
+      <body position="18.900000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep15">
+      <body position="18.100000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep16">
+      <body position="18.300000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep17">
+      <body position="18.500000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep18">
+      <body position="18.700000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep19">
+      <body position="18.900000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <box id="wall_29_24" size="5,1,0.45" movable="false">
+      <body position="6.5,-0.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_29_25" size="5,1,0.45" movable="false">
+      <body position="6.5,0.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_29_26" size="5,1,0.45" movable="false">
+      <body position="6.5,1.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_29_27" size="5,1,0.45" movable="false">
+      <body position="6.5,2.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_29_28" size="5,1,0.45" movable="false">
+      <body position="6.5,3.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_29_29" size="5,1,0.45" movable="false">
+      <body position="6.5,4.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_29_30" size="5,1,0.45" movable="false">
+      <body position="6.5,5.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_29_31" size="5,1,0.45" movable="false">
+      <body position="6.5,6.5,0" orientation="0,0,0" />
+    </box>
+  </arena>
+  <physics_engines>
+    <dynamics2d id="dyn2d" />
+  </physics_engines>
+  <media />
+</argos-configuration>

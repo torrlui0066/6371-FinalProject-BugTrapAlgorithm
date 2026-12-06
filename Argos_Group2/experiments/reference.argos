@@ -1,0 +1,222 @@
+<argos-configuration>
+  <framework>
+    <system threads="0" />
+    <experiment length="0" ticks_per_second="30" random_seed="7" />
+  </framework>
+  <controllers>
+    <group2_drive id="drive" library="./build/libgroup2">
+      <actuators>
+        <differential_steering implementation="default" />
+      </actuators>
+      <sensors>
+        <positioning implementation="default" />
+      </sensors>
+      <params />
+    </group2_drive>
+  </controllers>
+  <loop_functions library="./build/libgroup2" label="group2_loop" layout="reference" />
+  <arena size="50,50,2" center="0,0,1">
+    <floor id="floor" source="loop_functions" pixels_per_meter="10" />
+    <e-puck id="ep0">
+      <body position="18.100000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep1">
+      <body position="18.300000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep2">
+      <body position="18.500000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep3">
+      <body position="18.700000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep4">
+      <body position="18.900000000,2.200000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep5">
+      <body position="18.100000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep6">
+      <body position="18.300000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep7">
+      <body position="18.500000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep8">
+      <body position="18.700000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep9">
+      <body position="18.900000000,2.400000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep10">
+      <body position="18.100000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep11">
+      <body position="18.300000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep12">
+      <body position="18.500000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep13">
+      <body position="18.700000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep14">
+      <body position="18.900000000,2.600000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep15">
+      <body position="18.100000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep16">
+      <body position="18.300000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep17">
+      <body position="18.500000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep18">
+      <body position="18.700000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <e-puck id="ep19">
+      <body position="18.900000000,2.800000000,0" orientation="0,0,0" />
+      <controller config="drive" />
+    </e-puck>
+    <box id="wall_9_16" size="12,1,0.45" movable="false">
+      <body position="-10.0,-8.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_17" size="12,1,0.45" movable="false">
+      <body position="-10.0,-7.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_18" size="12,1,0.45" movable="false">
+      <body position="-10.0,-6.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_19" size="2,1,0.45" movable="false">
+      <body position="-15.0,-5.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_19" size="1,1,0.45" movable="false">
+      <body position="-4.5,-5.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_34_19" size="4,1,0.45" movable="false">
+      <body position="11.0,-5.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_20" size="2,1,0.45" movable="false">
+      <body position="-15.0,-4.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_20" size="1,1,0.45" movable="false">
+      <body position="-4.5,-4.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_34_20" size="4,1,0.45" movable="false">
+      <body position="11.0,-4.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_21" size="4,1,0.45" movable="false">
+      <body position="-14.0,-3.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_21" size="1,1,0.45" movable="false">
+      <body position="-4.5,-3.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_34_21" size="4,1,0.45" movable="false">
+      <body position="11.0,-3.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_22" size="4,1,0.45" movable="false">
+      <body position="-14.0,-2.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_22" size="1,1,0.45" movable="false">
+      <body position="-4.5,-2.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_34_22" size="4,1,0.45" movable="false">
+      <body position="11.0,-2.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_23" size="1,1,0.45" movable="false">
+      <body position="-4.5,-1.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_24" size="1,1,0.45" movable="false">
+      <body position="-4.5,-0.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_25" size="1,1,0.45" movable="false">
+      <body position="-4.5,0.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_26" size="4,1,0.45" movable="false">
+      <body position="-14.0,1.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_26" size="1,1,0.45" movable="false">
+      <body position="-4.5,1.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_30_26" size="3,1,0.45" movable="false">
+      <body position="6.5,1.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_27" size="4,1,0.45" movable="false">
+      <body position="-14.0,2.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_27" size="1,1,0.45" movable="false">
+      <body position="-4.5,2.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_30_27" size="4,1,0.45" movable="false">
+      <body position="7.0,2.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_28" size="2,1,0.45" movable="false">
+      <body position="-15.0,3.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_28" size="1,1,0.45" movable="false">
+      <body position="-4.5,3.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_30_28" size="4,1,0.45" movable="false">
+      <body position="7.0,3.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_29" size="2,1,0.45" movable="false">
+      <body position="-15.0,4.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_29" size="1,1,0.45" movable="false">
+      <body position="-4.5,4.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_31_29" size="1,1,0.45" movable="false">
+      <body position="6.5,4.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_30" size="2,1,0.45" movable="false">
+      <body position="-15.0,5.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_30" size="1,1,0.45" movable="false">
+      <body position="-4.5,5.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_31" size="2,1,0.45" movable="false">
+      <body position="-15.0,6.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_20_31" size="1,1,0.45" movable="false">
+      <body position="-4.5,6.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_32" size="12,1,0.45" movable="false">
+      <body position="-10.0,7.5,0" orientation="0,0,0" />
+    </box>
+    <box id="wall_9_33" size="12,1,0.45" movable="false">
+      <body position="-10.0,8.5,0" orientation="0,0,0" />
+    </box>
+  </arena>
+  <physics_engines>
+    <dynamics2d id="dyn2d" />
+  </physics_engines>
+  <media />
+  <visualization>
+    <qt-opengl>
+      <camera>
+        <placements>
+          <placement index="0" position="0,0,65" look_at="0,0,0" up="0,1,0" lens_focal_length="25" />
+        </placements>
+      </camera>
+    </qt-opengl>
+  </visualization>
+</argos-configuration>

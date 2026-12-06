@@ -1,0 +1,13 @@
+python3 tests/check_scenes.py
+rectangle.argos OK
+rectangle_headless.argos OK
+reference.argos OK
+reference_headless.argos OK
+triangle.argos OK
+triangle_headless.argos OK
+./build/drive_test reference
+reference steps=6411 delivered=15 uploads=262 drive_ticks=3268684
+./build/drive_test rectangle
+rectangle steps=4328 delivered=15 uploads=199 drive_ticks=2172723
+./build/drive_test triangle
+triangle steps=4173 delivered=15 uploads=174 drive_ticks=2132682
