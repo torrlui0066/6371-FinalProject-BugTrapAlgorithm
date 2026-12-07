@@ -1,0 +1,3 @@
+reference steps=618 delivered=15 uploads=123 drive_ticks=505959
+rectangle steps=702 delivered=15 uploads=159 drive_ticks=596718
+triangle steps=739 delivered=15 uploads=166 drive_ticks=625221
